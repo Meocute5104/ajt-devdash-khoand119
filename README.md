@@ -1,6 +1,8 @@
 # DevDash — Typed Async Dashboard
 
-An advanced, strict TypeScript single-page application dashboard loading real-time async product and category data from public REST APIs. Built with Vite, ES6+, and modern glassmorphism UI styles.
+**Live Demo:** [https://meocute5104.github.io/ajt-devdash-khoand119/](https://meocute5104.github.io/ajt-devdash-khoand119/)
+
+An advanced, strict TypeScript single-page application dashboard loading real-time async product and category data from public REST APIs. Built with Vite, ES6+, and a clean, minimalist design system.
 
 ---
 
@@ -45,7 +47,7 @@ ajt-devdash/
 │   ├── state.ts           # State machine manager & filter HOF transformations
 │   ├── ui.ts              # UI rendering with exhaustive state switch narrowing
 │   └── utils.ts           # Debounce, assertNever, and ExpiringCache class
-└── src/style.css          # Premium glassmorphic design and micro-animations
+└── src/style.css          # Clean minimalist layout stylesheet
 ```
 
 ---
@@ -83,10 +85,20 @@ npm run preview
 
 ---
 
-## 🎨 Visual Design System
+## 🎨 Visual Design System & Screenshots
 
-The application features a modern **dark-first glassmorphism design**:
-- **Background:** Deep obsidian gradients accented by glowing radial light leaks.
-- **Panels:** Glassmorphic layout panels using semi-transparent containers, fine white borders, and real-time backdrop blur filter.
-- **Animations:** Subtle transition delays, hover card elevations, glowing outline gradients, pulsating indicators, and shimmering skeleton loading cards.
-- **Responsive:** Adaptive grid styling reflows cards and filters smoothly from ultra-wide desktops to mobile viewport widths.
+The application features a modern, clean, minimalist slate-light design system:
+- **Background:** Soft slate-gray `#f8fafc` for maximum readability and visual comfort.
+- **Panels:** Crisp white card layouts with fine `#e2e8f0` borders and soft shadows.
+- **Responsive:** Adaptive layout that works beautifully across mobile viewports and desktops.
+
+### App Screenshots
+
+#### 1. Main Dashboard View
+![All Products](./src/assets/all_product.png)
+
+#### 2. Search & Filter HOF Operations
+![Search and Filter](./src/assets/search_and_filter_product.png)
+
+#### 3. Detailed Specs Drawer View
+![Product Detailed View](./src/assets/product_detailed.jpeg)
