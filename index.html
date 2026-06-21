@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DevDash - A strict TypeScript single-page application dashboard loading async data from public REST APIs with memoized caches, search, sort, and detail sliding views." />
+    <title>DevDash — Advanced Typed Async Dashboard</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="dashboard-wrapper">
+        <!-- Header -->
+        <header class="app-header glass-panel" id="main-header">
+          <div class="brand-section">
+            <div class="brand-logo">DD</div>
+            <div class="brand-title">
+              <h1>DevDash</h1>
+              <p>Typed Async Board</p>
+            </div>
+          </div>
+          <div class="system-status">
+            <span class="status-dot" id="status-dot"></span>
+            <span id="status-text">System Active</span>
+          </div>
+        </header>
+
+        <!-- Search, Sort and Controls -->
+        <section class="controls-bar glass-panel" id="controls-bar">
+          <div class="search-box-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="search-input" class="search-input" placeholder="Search by name, tags, description..." autocomplete="off" />
+          </div>
+
+          <div class="sort-container">
+            <select id="sort-select" class="select-input">
+              <option value="title">Sort by Title</option>
+              <option value="price">Sort by Price</option>
+              <option value="rating">Sort by Rating</option>
+            </select>
+            <button id="sort-order-btn" class="btn-icon" title="Toggle Sort Order">
+              <span id="sort-order-icon">▲</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Main Body -->
+        <div class="dashboard-body">
+          <!-- Sidebar Filters -->
+          <aside class="filter-sidebar glass-panel" id="sidebar-filters">
+            <div class="sidebar-section">
+              <div class="sidebar-section-title">
+                <span>Categories</span>
+                <button id="clear-filters-btn" class="clear-filters-btn">Reset</button>
+              </div>
+              <nav class="category-list" id="category-list" aria-label="Product categories">
+                <!-- Rendered dynamically -->
+              </nav>
+            </div>
+
+            <div class="sidebar-section">
+              <div class="sidebar-section-title">
+                <span>Price Limit</span>
+              </div>
+              <div class="price-range-container">
+                <div class="price-inputs">
+                  <span>$0</span>
+                  <span id="price-limit-val">$2000</span>
+                </div>
+                <input type="range" id="price-slider" class="price-slider" min="0" max="2000" step="10" value="2000" />
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Grid -->
+          <main class="content-area" id="main-content">
+            <!-- Rendered dynamically (grid, skeleton, error) -->
+          </main>
+        </div>
+      </div>
+
+      <!-- Detail Drawer overlay and container -->
+      <div class="detail-drawer-overlay" id="detail-overlay"></div>
+      <div class="detail-drawer" id="detail-drawer" aria-modal="true" role="dialog">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
